@@ -149,14 +149,6 @@
         "Tsubame Club": "/proxy/api/imgchest/chapter/9p4noj2d57n"
       }
     },
-    "80.1": {
-      "title": "Skip and Loafer: Bureacracy Edition",
-      "volume": "14",
-      "last_updated": "1783351647",
-      "groups": {
-        "Tsubame Club": "/proxy/api/imgchest/chapter/xny8n5zkwyb"
-      }
-    },
     "82": {
       "title": "Leisurely Spring Break",
       "volume": "14",
@@ -172,7 +164,7 @@
       "groups": {
         "Tsubame Club": "/proxy/api/imgchest/chapter/dl7pop9384o"
       }
-       },
+    },
     "84": {
       "title": "Rippling Final Year",
       "volume": "15",
@@ -180,14 +172,22 @@
       "groups": {
         "Tsubame Club": "/proxy/api/imgchest/chapter/ljyqjnqnn72"
       }
-        },
+    },
     "85": {
       "title": "Wandering Yokohama",
       "volume": "15",
       "last_updated": "1797802740",
       "groups": {
         "Tsubame Club": "/proxy/api/imgchest/chapter/ny8xppvjp4b"
-        }
+      }
+    },
+    "80.1": {
+      "title": "Skip and Loafer: Bureacracy Edition",
+      "volume": "14",
+      "last_updated": "1783351647",
+      "groups": {
+        "Tsubame Club": "/proxy/api/imgchest/chapter/xny8n5zkwyb"
       }
     }
   }
+}
